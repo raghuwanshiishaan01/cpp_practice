@@ -1,0 +1,13 @@
+
+# Compiled executables
+*.exe
+*.out
+*.o
+*.obj
+
+# Debugging files
+*.pdb
+*.ilk
+
+# Temporary files
+*.tmp
